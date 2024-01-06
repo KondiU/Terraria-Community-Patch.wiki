@@ -7,7 +7,7 @@
 6. Go to _Workshop/Mod Packs_
 7. Click "**Enable only this list**"
 
-PART 2 - RESOURCE PACKS
+# PART 2 - RESOURCE PACKS
 1. Open ["**Terraria Community Patch - Resource Packs [2/3]**"](https://steamcommunity.com/sharedfiles/filedetails/?id=2963359012)
 2. Click "**Subscribe to all**" button
 3. Launch tModLoader
@@ -15,7 +15,7 @@ PART 2 - RESOURCE PACKS
 5. Click "**Enable**" on all of the Resource Packs included in the collection 
 6. Order all of the Resource Packs in the exact same way to how they are in the collection using "**Move Backwards**" and "**Move Frontwards**" buttons
 
-PART 3 - ADDONS*
+# PART 3 - ADDONS*
 1. Open ["**Terraria Community Patch - Addons [3/3]**"]
 2. Pick the Resource Pack you want
 3. Launch tModLoader
@@ -23,4 +23,4 @@ PART 3 - ADDONS*
 5. Click "**Enable**" on Resource Pack you subscribed
 6. Put the Resource Pack on the top of the previously enabled Resource Packs
 
-*This part is optional and is not required for proper work of the pack.
+_*This part is optional and is not required for proper work of the pack._
